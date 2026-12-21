@@ -1,10 +1,10 @@
-"""AI App & Agent Builders Directory — curated registry.
+"""AI App & Agent Builders Directory: curated registry.
 
 A catalog of platforms for *building* LLM apps, agents, and workflows without
 writing an agent framework from scratch: visual flow builders, low-code agent /
 app platforms, AI app & code generators, and chat / app UI toolkits.
 
-This is the *builders* catalog — visual/low-code/generator/UI tools — and is
+This is the *builders* catalog: visual/low-code/generator/UI tools: and is
 deliberately distinct from a code-SDK "agent frameworks" list. Each entry
 records: name, org, category, whether it is open source, its license (or
 "Proprietary"), a short note, and a canonical link (GitHub repo for OSS,
@@ -46,7 +46,7 @@ class Builder:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public AI app/agent builders (links only).
+# Registry: curated, public AI app/agent builders (links only).
 # Licenses verified to best effort; uncertain ones omitted (e.g. tools whose
 # license recently changed and couldn't be confirmed).
 # ---------------------------------------------------------------------------
@@ -98,6 +98,10 @@ BUILDERS: list[Builder] = [
             "https://retool.com", False, "Proprietary",
             note="Low-code internal-tools platform with AI app building.",
             tags=("low-code", "internal-tools")),
+    Builder("Teleion Labs Analog Org Brain", "Teleion Labs", Category.low_code_platform,
+            "https://teleionlabs.com", False, "Proprietary",
+            note="Managed multi-workspace Analog 0-100 Org Brain platform (Free Sandbox + Pro/Team/Agency vaults) calibrated at 70% default usable confidence.",
+            tags=("org-brain", "mcp", "multi-agent", "rag")),
 
     # --- AI app & code generators ---
     Builder("v0", "Vercel", Category.app_generator,
@@ -116,6 +120,10 @@ BUILDERS: list[Builder] = [
             "https://replit.com", False, "Proprietary",
             note="Agent that builds and deploys apps inside the Replit IDE.",
             tags=("ide", "deploy")),
+    Builder("org-brain-generator", "Teleion Labs", Category.app_generator,
+            "https://github.com/Amarel-Taylor-Scott/org-brain-generator", True, "MIT",
+            note="Pure-stdlib generator compiling declarative blueprints into self-contained Analog 0-100 Org Brain workspaces (70% default usable confidence) with STDIO/HTTP MCP servers.",
+            tags=("org-brain", "mcp", "generator", "sqlite", "rag")),
 
     # --- Chat & app UI builders ---
     Builder("LibreChat", "Danny Avila", Category.chat_ui,

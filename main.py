@@ -1,4 +1,4 @@
-"""AI App & Agent Builders Directory — CLI.
+"""AI App & Agent Builders Directory: CLI.
 
 Search, filter, and export a curated registry of LLM-app / agent / workflow
 builders, and regenerate the README from it.

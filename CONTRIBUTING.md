@@ -1,16 +1,16 @@
 # Contributing
 
 This is a curated directory of public **AI app & agent builders**. Listings are
-pointers to upstream repos/homepages (name, org, category, license) — no
+pointers to upstream repos/homepages (name, org, category, license): no
 third-party code is vendored.
 
 ## Add or update an entry
 
-1. Edit [`data.py`](data.py) — add a `Builder(...)` with the correct category,
+1. Edit [`data.py`](data.py): add a `Builder(...)` with the correct category,
    the `open_source` flag, the EXACT license (or `"Proprietary"` /
    `"Sustainable Use License"` etc.), a short note, and the canonical link
    (GitHub repo for OSS, homepage for hosted services). Omit anything you can't
-   verify — tools whose license recently changed are deliberately left out until
+   verify: tools whose license recently changed are deliberately left out until
    confirmed.
 2. Run `python main.py generate` to refresh `README.md`.
 3. Run `pytest -q`.
