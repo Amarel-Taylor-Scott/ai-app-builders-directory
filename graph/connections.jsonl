@@ -1,0 +1,22 @@
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:appsmithorg/appsmith", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:budibase/budibase", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:chainlit/chainlit", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:flowiseai/flowise", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:gradio-app/gradio", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:ironclad/rivet", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:langflow-ai/langflow", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:langgenius/dify", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:mintplex-labs/anything-llm", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:n8n-io/n8n", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:reflex-dev/reflex", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "to": "github:streamlit/streamlit", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-app-builders-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-app-builders-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
